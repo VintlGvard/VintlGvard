@@ -275,7 +275,7 @@
   <text class="sans text" x="88" y="183" font-size="12.5" font-weight="700">LugoTUI</text>
   <text class="sans muted" x="88" y="201" font-size="10.5">Declarative TUI framework for Go and Lua with reactiv…</text>
   <text class="mono text" x="828" y="182" font-size="10" text-anchor="end">★ 2</text>
-  <text class="mono muted" x="828" y="201" font-size="9.5" text-anchor="end">Go · 12 Dec 2026</text>
+  <text class="mono muted" x="828" y="201" font-size="9.5" text-anchor="end">Go · 13 Dec 2026</text>
   </g>
 </g>
 <g class="fadeup" style="animation-delay:0.46s">
@@ -317,9 +317,9 @@
   <text class="sans" x="48" y="87" font-size="11" fill="#E8EEF4">Go</text>
   <rect class="breathe" style="animation-delay:0.00s" x="200" y="78" width="512" height="10" rx="5" fill="#FFFFFF" fill-opacity=".1"/>
   <rect x="5" y="78" width="5" height="10" rx="5" fill="url(#accentGrad)" transform="translate(195 0)">
-    <animate attributeName="width" from="5" to="390" dur="0.8s" begin="0.30s" fill="freeze"/>
+    <animate attributeName="width" from="5" to="393" dur="0.8s" begin="0.30s" fill="freeze"/>
   </rect>
-  <text class="mono muted" x="852" y="87" font-size="9.5" text-anchor="end">76.2%</text>
+  <text class="mono muted" x="852" y="87" font-size="9.5" text-anchor="end">76.7%</text>
 </g>
 <g class="fadeup" style="animation-delay:0.27s">
   <text class="sans" x="48" y="117" font-size="11" fill="#E8EEF4">TypeScript</text>
@@ -335,15 +335,15 @@
   <rect x="5" y="138" width="5" height="10" rx="5" fill="#5B6472" transform="translate(195 0)">
     <animate attributeName="width" from="5" to="22" dur="0.8s" begin="0.44s" fill="freeze"/>
   </rect>
-  <text class="mono muted" x="852" y="147" font-size="9.5" text-anchor="end">4.2%</text>
+  <text class="mono muted" x="852" y="147" font-size="9.5" text-anchor="end">4.3%</text>
 </g>
 <g class="fadeup" style="animation-delay:0.41s">
   <text class="sans" x="48" y="177" font-size="11" fill="#8B95A5">CSS</text>
   <rect class="breathe" style="animation-delay:0.90s" x="200" y="168" width="512" height="10" rx="5" fill="#FFFFFF" fill-opacity=".1"/>
   <rect x="5" y="168" width="5" height="10" rx="5" fill="#5B6472" transform="translate(195 0)">
-    <animate attributeName="width" from="5" to="14" dur="0.8s" begin="0.51s" fill="freeze"/>
+    <animate attributeName="width" from="5" to="12" dur="0.8s" begin="0.51s" fill="freeze"/>
   </rect>
-  <text class="mono muted" x="852" y="177" font-size="9.5" text-anchor="end">2.7%</text>
+  <text class="mono muted" x="852" y="177" font-size="9.5" text-anchor="end">2.4%</text>
 </g>
 <g class="fadeup" style="animation-delay:0.48s">
   <text class="sans" x="48" y="207" font-size="11" fill="#8B95A5">Lua</text>
@@ -357,9 +357,9 @@
   <text class="sans" x="48" y="237" font-size="11" fill="#8B95A5">Other</text>
   <rect class="breathe" style="animation-delay:1.50s" x="200" y="228" width="512" height="10" rx="5" fill="#FFFFFF" fill-opacity=".1"/>
   <rect x="5" y="228" width="5" height="10" rx="5" fill="#5B6472" transform="translate(195 0)">
-    <animate attributeName="width" from="5" to="14" dur="0.8s" begin="0.65s" fill="freeze"/>
+    <animate attributeName="width" from="5" to="12" dur="0.8s" begin="0.65s" fill="freeze"/>
   </rect>
-  <text class="mono muted" x="852" y="237" font-size="9.5" text-anchor="end">2.7%</text>
+  <text class="mono muted" x="852" y="237" font-size="9.5" text-anchor="end">2.4%</text>
 </g>
   </g>
 </g>
